@@ -1,0 +1,28 @@
+name: laten
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^6.1.0
+  shared_preferences: ^2.3.2
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/art/backgrounds/
+    - assets/art/props/
+    - assets/art/foto/
+    - assets/art/anomali/
+    - assets/ui/ikon/png/
+    - assets/audio/sfx/
+    - assets/audio/musik/
+    - assets/data/scenes.json
+    - assets/brand/
+  fonts:
+    - family: Garamond
+      fonts:
+        - asset: assets/fonts/eb-garamond-400-normal.ttf
+        - asset: assets/fonts/eb-garamond-700-normal.ttf
+          weight: 700

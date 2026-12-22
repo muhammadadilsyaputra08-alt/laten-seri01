@@ -1,0 +1,373 @@
+{
+ "resolution": [
+  1920,
+  1080
+ ],
+ "scenes": {
+  "00_rumah_depan": {
+   "background": "art/backgrounds/00_rumah_depan_bg.png",
+   "layers": [],
+   "light": {
+    "x": 900,
+    "y": 250,
+    "color": "#ffd89a"
+   }
+  },
+  "01_ruang_tamu": {
+   "background": "art/backgrounds/01_ruang_tamu_bg.png",
+   "layers": [
+    {
+     "id": "pintu_0",
+     "sprite": "art/props/pintu.png",
+     "x": 190,
+     "y": 196,
+     "w": 250,
+     "h": 600,
+     "z": 1
+    },
+    {
+     "id": "tanaman_1",
+     "sprite": "art/props/tanaman.png",
+     "x": 450,
+     "y": 480,
+     "w": 180,
+     "h": 330,
+     "z": 2
+    },
+    {
+     "id": "potret_keluarga_2",
+     "sprite": "art/props/potret_keluarga.png",
+     "x": 690,
+     "y": 230,
+     "w": 380,
+     "h": 260,
+     "z": 3
+    },
+    {
+     "id": "jam_0240_3",
+     "sprite": "art/props/jam_0240.png",
+     "x": 1180,
+     "y": 210,
+     "w": 170,
+     "h": 170,
+     "z": 4
+    },
+    {
+     "id": "rak_buku_4",
+     "sprite": "art/props/rak_buku.png",
+     "x": 1350,
+     "y": 170,
+     "w": 260,
+     "h": 640,
+     "z": 5
+    },
+    {
+     "id": "tv_tabung_5",
+     "sprite": "art/props/tv_tabung.png",
+     "x": 1640,
+     "y": 440,
+     "w": 260,
+     "h": 420,
+     "z": 6
+    },
+    {
+     "id": "sofa_6",
+     "sprite": "art/props/sofa.png",
+     "x": 620,
+     "y": 580,
+     "w": 640,
+     "h": 250,
+     "z": 7
+    },
+    {
+     "id": "meja_tamu_7",
+     "sprite": "art/props/meja_tamu.png",
+     "x": 690,
+     "y": 740,
+     "w": 520,
+     "h": 180,
+     "z": 8
+    },
+    {
+     "id": "lampu_gantung_8",
+     "sprite": "art/props/lampu_gantung.png",
+     "x": 860,
+     "y": 0,
+     "w": 200,
+     "h": 160,
+     "z": 9
+    }
+   ],
+   "light": {
+    "x": 960,
+    "y": 200,
+    "color": "#ffd89a"
+   }
+  },
+  "02_dapur": {
+   "background": "art/backgrounds/02_dapur_bg.png",
+   "layers": [
+    {
+     "id": "jendela_0",
+     "sprite": "art/props/jendela.png",
+     "x": 230,
+     "y": 180,
+     "w": 260,
+     "h": 330,
+     "z": 1
+    },
+    {
+     "id": "kompor_panci_1",
+     "sprite": "art/props/kompor_panci.png",
+     "x": 620,
+     "y": 500,
+     "w": 420,
+     "h": 330,
+     "z": 2
+    },
+    {
+     "id": "lemari_2",
+     "sprite": "art/props/lemari.png",
+     "x": 1500,
+     "y": 240,
+     "w": 300,
+     "h": 560,
+     "z": 3
+    },
+    {
+     "id": "rak_buku_3",
+     "sprite": "art/props/rak_buku.png",
+     "x": 1140,
+     "y": 170,
+     "w": 260,
+     "h": 640,
+     "z": 4
+    },
+    {
+     "id": "meja_tamu_4",
+     "sprite": "art/props/meja_tamu.png",
+     "x": 260,
+     "y": 760,
+     "w": 520,
+     "h": 180,
+     "z": 5
+    },
+    {
+     "id": "lampu_gantung_5",
+     "sprite": "art/props/lampu_gantung.png",
+     "x": 760,
+     "y": 0,
+     "w": 200,
+     "h": 160,
+     "z": 6
+    }
+   ],
+   "light": {
+    "x": 860,
+    "y": 220,
+    "color": "#ffd89a"
+   }
+  },
+  "03_kamar_tidur": {
+   "background": "art/backgrounds/03_kamar_tidur_bg.png",
+   "layers": [
+    {
+     "id": "lemari_0",
+     "sprite": "art/props/lemari.png",
+     "x": 120,
+     "y": 250,
+     "w": 300,
+     "h": 560,
+     "z": 1
+    },
+    {
+     "id": "jendela_1",
+     "sprite": "art/props/jendela.png",
+     "x": 560,
+     "y": 170,
+     "w": 260,
+     "h": 330,
+     "z": 2
+    },
+    {
+     "id": "potret_keluarga_2",
+     "sprite": "art/props/potret_keluarga.png",
+     "x": 920,
+     "y": 190,
+     "w": 380,
+     "h": 260,
+     "z": 3
+    },
+    {
+     "id": "cermin_rias_3",
+     "sprite": "art/props/cermin_rias.png",
+     "x": 1500,
+     "y": 380,
+     "w": 300,
+     "h": 480,
+     "z": 4
+    },
+    {
+     "id": "ranjang_4",
+     "sprite": "art/props/ranjang.png",
+     "x": 580,
+     "y": 580,
+     "w": 720,
+     "h": 330,
+     "z": 5
+    },
+    {
+     "id": "lampu_gantung_5",
+     "sprite": "art/props/lampu_gantung.png",
+     "x": 1190,
+     "y": 0,
+     "w": 200,
+     "h": 160,
+     "z": 6
+    }
+   ],
+   "light": {
+    "x": 1290,
+    "y": 200,
+    "color": "#ffd89a"
+   }
+  },
+  "04_kamar_gelap": {
+   "background": "art/backgrounds/04_kamar_gelap_bg.png",
+   "layers": [
+    {
+     "id": "pintu_0",
+     "sprite": "art/props/pintu.png",
+     "x": 90,
+     "y": 196,
+     "w": 250,
+     "h": 600,
+     "z": 1
+    },
+    {
+     "id": "potret_wajah_hilang_1",
+     "sprite": "art/props/potret_wajah_hilang.png",
+     "x": 770,
+     "y": 190,
+     "w": 380,
+     "h": 260,
+     "z": 2
+    },
+    {
+     "id": "meja_tamu_2",
+     "sprite": "art/props/meja_tamu.png",
+     "x": 300,
+     "y": 710,
+     "w": 520,
+     "h": 180,
+     "z": 3
+    },
+    {
+     "id": "botol_developer_3",
+     "sprite": "art/props/botol_developer.png",
+     "x": 400,
+     "y": 540,
+     "w": 300,
+     "h": 200,
+     "z": 4
+    },
+    {
+     "id": "baki_cuci_4",
+     "sprite": "art/props/baki_cuci.png",
+     "x": 880,
+     "y": 700,
+     "w": 640,
+     "h": 170,
+     "z": 5
+    },
+    {
+     "id": "lemari_5",
+     "sprite": "art/props/lemari.png",
+     "x": 1500,
+     "y": 240,
+     "w": 300,
+     "h": 560,
+     "z": 6
+    },
+    {
+     "id": "lampu_safelight_6",
+     "sprite": "art/props/lampu_safelight.png",
+     "x": 860,
+     "y": 0,
+     "w": 200,
+     "h": 160,
+     "z": 7
+    }
+   ],
+   "light": {
+    "x": 960,
+    "y": 200,
+    "color": "#ff3b28"
+   }
+  },
+  "05_loteng": {
+   "background": "art/backgrounds/05_loteng_bg.png",
+   "layers": [
+    {
+     "id": "lemari_0",
+     "sprite": "art/props/lemari.png",
+     "x": 260,
+     "y": 330,
+     "w": 300,
+     "h": 560,
+     "z": 1
+    },
+    {
+     "id": "kotak_arsip_1",
+     "sprite": "art/props/kotak_arsip.png",
+     "x": 660,
+     "y": 680,
+     "w": 260,
+     "h": 200,
+     "z": 2
+    },
+    {
+     "id": "kotak_arsip_2",
+     "sprite": "art/props/kotak_arsip.png",
+     "x": 900,
+     "y": 720,
+     "w": 260,
+     "h": 200,
+     "z": 3
+    },
+    {
+     "id": "kotak_arsip_3",
+     "sprite": "art/props/kotak_arsip.png",
+     "x": 780,
+     "y": 530,
+     "w": 260,
+     "h": 200,
+     "z": 4
+    },
+    {
+     "id": "potret_keluarga_4",
+     "sprite": "art/props/potret_keluarga.png",
+     "x": 1180,
+     "y": 420,
+     "w": 380,
+     "h": 260,
+     "z": 5
+    },
+    {
+     "id": "jendela_5",
+     "sprite": "art/props/jendela.png",
+     "x": 830,
+     "y": 210,
+     "w": 260,
+     "h": 330,
+     "z": 6
+    }
+   ],
+   "light": {
+    "x": 960,
+    "y": 370,
+    "color": "#ffd89a"
+   }
+  }
+ }
+}
